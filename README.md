@@ -29,36 +29,19 @@ The analysis rests on three metrics. Think of them as three witnesses, each tell
 2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
 3. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
 
-| Pair | Column 2 | Column 3 |
+| Pair | Orders together | Support |
 | :--- | :---: | ---: |
-| Left-aligned | Center-aligned | Right-aligned |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
-### 4. The Discovery: Compatibility Runs the Basket
+|iPhone + Lightning Charging Cable | 1,011 | 0.54% |
+| Google Phone + USB-C Charging Cable | 997 | 0.54% |
+| iPhone + Wired Headphones | 462 | 0.25% |
+| Google Phone + Wired Headphones | 422 | 0.23% |
+| iPhone + Apple AirPods | 373 | 0.20% |
+| Vareebadd Phone + USB-C Charging Cable | 368 | 0.20%|
+| Google Phone + Bose SoundSport Headphones | 228 | 0.12%|
+
+4. The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
-Pair
-Orders together
-Support
-iPhone + Lightning Charging Cable
-1,011
-0.54%
-Google Phone + USB-C Charging Cable
-997
-0.54%
-iPhone + Wired Headphones
-462
-0.25%
-Google Phone + Wired Headphones
-422
-0.23%
-iPhone + Apple AirPods
-373
-0.20%
-Vareebadd Phone + USB-C Charging Cable
-368
-0.20%
-Google Phone + Bose SoundSport Headphones
-228
-0.12%
+
 Three things stand out.
 The phone decides the cable. iPhones travel with Lightning cables. Google and Vareebadd phones travel with USB-C. Customers are not browsing for cables. They are solving a compatibility problem the moment they buy the phone. Confidence for these pairs is [CONF] and lift is [LIFT], which confirms this is a real attachment and not a coincidence of popular products.
 The ecosystem decides the audio. Apple AirPods appear with iPhones, while Bose headphones appear with the Google Phone. Brand loyalty and ecosystem choices show up directly in the baskets.
