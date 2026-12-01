@@ -29,6 +29,10 @@ The analysis rests on three metrics. Think of them as three witnesses, each tell
 2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
 3. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
 
+| Pair | Column 2 | Column 3 |
+| :--- | :---: | ---: |
+| Left-aligned | Center-aligned | Right-aligned |
+| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
 ### 4. The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
 Pair
