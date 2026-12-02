@@ -16,7 +16,7 @@ A market basket analysis story: what 185,686 orders revealed about the things cu
 ### Tools: MySQL, SQL window functions and CTEs
 
 <details>
-  <summary><b>Read more about my experience...</b></summary>
+  <summary><b>Read more..</b></summary>
   <br>
 
 
