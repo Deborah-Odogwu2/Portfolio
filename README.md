@@ -1,20 +1,30 @@
 # Portfolio
-## ABOUT ME
-I am a data analysts, business intelligence expert, database administrator
+## 😊 ABOUT ME
+Hi there 👋 I'm Deborah Odogwu, a data analyst with a passion for turning raw data into clear, actionable insights that support business decisions. With a background in economics, I understand how numbers connect to real business outcomes and I'm building on that with hands-on skills in data analysis, visualization, and reporting.
 
-<1-- Section 2: List 3-4 Key Project-->
+## 🔍 WHAT I DO
+- 📊 Data analysis: I clean,organise and analyse data in Excel and SQL to find patterns and answer business questions.
+- 📈 Dashboards & visualization: I build interactive Power BI dashboards that make performance easy to understand at a glance.
+- 🧹 Data cleaning & preparation:I turn messy, raw data into accurate datasets that are ready for analysis.
+- 📝 Reporting & insights:I summarise findings into clear reports that help teams make decisions.
+- 💼 Business thinking: My economics background helps me connect the numbers to real business outcomes.
+  
 ## MY PROJECTS:
-
 ### MARKET BASKET ANALYSIS: The  Cable Behind the Phone
 The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
 ### Tools: MySQL, SQL window functions and CTEs
 
-### 1. The Opening Scene
+<details>
+  <summary><b>Read more about my experience...</b></summary>
+  <br>
+
+
+- ### 1. The Opening Scene
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
 
-### 2. The Question Behind the Analysis
+- ### 2. The Question Behind the Analysis
 Every retailer is sitting on a hidden asset: its receipts. Each order is a small story of what people needed at the same moment. Most businesses count what sells. Far fewer ask what sells together.
 That question matters more than ever. Today's businesses face problems that sit right on top of it:
 - Shrinking margins. Selling one more item to a customer who is already buying is far cheaper than finding a new customer.
@@ -23,9 +33,13 @@ That question matters more than ever. Today's businesses face problems that sit 
 - Generic recommendations. Shoppers now expect "you might also need..." suggestions that are actually useful.
 Market basket analysis answers all of these by turning raw transaction logs into evidence about customer behaviour.
 
-### 3. Meet the Three Characters
+- ### 3. Meet the Three Characters
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
 1. Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
+| Support Query | Support Value |
+| :---: | :---: |
+| ![Alt text 1](image1.png) | ![Alt text 2](image2.png) |
+
 2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
 3. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
 
@@ -39,7 +53,7 @@ The analysis rests on three metrics. Think of them as three witnesses, each tell
 | Vareebadd Phone + USB-C Charging Cable | 368 | 0.20%|
 | Google Phone + Bose SoundSport Headphones | 228 | 0.12%|
 
-4. The Discovery: Compatibility Runs the Basket
+- ### The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
 
 Three things stand out.
@@ -119,3 +133,4 @@ Number of orders containing a phone
 [ESTIMATE]
 Phone orders x assumed uplift x average cable price
 Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and support percentages are already correct from your original output.
+</details>
