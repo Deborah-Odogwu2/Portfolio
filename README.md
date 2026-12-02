@@ -24,6 +24,7 @@ A market basket analysis story: what 185,686 orders revealed about the things cu
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
 
+
 - ### 2. The Question Behind the Analysis
 Every retailer is sitting on a hidden asset: its receipts. Each order is a small story of what people needed at the same moment. Most businesses count what sells. Far fewer ask what sells together.
 That question matters more than ever. Today's businesses face problems that sit right on top of it:
@@ -32,6 +33,7 @@ That question matters more than ever. Today's businesses face problems that sit 
 - Stock-outs. Running out of a cable that customers always buy with a phone costs the cable sale and sours the phone sale.
 - Generic recommendations. Shoppers now expect "you might also need..." suggestions that are actually useful.
 Market basket analysis answers all of these by turning raw transaction logs into evidence about customer behaviour.
+
 
 - ### 3. Meet the Three Characters
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
